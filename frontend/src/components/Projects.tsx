@@ -19,10 +19,12 @@ export default function Projects() {
             (category === 'All' || project.categories.includes(category)) &&
             (year === 'All' || project.year === year)
         ).length;
-    const filteredProjects = projects.filter((project) =>
-        (activeFilter === 'All' || project.categories.includes(activeFilter)) &&
-        (activeYear === 'All' || project.year === activeYear)
-    );
+    const filteredProjects = projects
+        .filter((project) =>
+            (activeFilter === 'All' || project.categories.includes(activeFilter)) &&
+            (activeYear === 'All' || project.year === activeYear)
+        )
+        .sort((a, b) => (b.year ?? '').localeCompare(a.year ?? ''));
 
     return (
         <section id="projects" className="section">
