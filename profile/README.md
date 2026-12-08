@@ -16,7 +16,7 @@
 
 ### 🚀 About Me
 
-Junior AI / Software Engineer with **3+ years** of hands-on experience delivering full-stack, cloud-based, and AI-driven solutions in enterprise environments at **Sasol**. I design, build, and deploy scalable applications using **DevSecOps** practices, **Azure** cloud platforms, and modern **AI/GenAI** technologies — with a strong track record across South Africa and Germany teams.
+AI / Software Engineer & Data Scientist with **4+ years of experience** delivering data-driven, machine learning, and enterprise AI solutions. Strong foundation in **statistics, mathematics, and computer science**, with hands-on experience in **Python, SQL, predictive modelling, statistical analysis, data engineering, and model validation**. Experienced in developing and deploying ML and AI solutions within **Microsoft Azure** and production enterprise environments.
 
 - 🔭 Building AI-enabled platforms, knowledge assistants, and data products
 - 🧠 Focused on **RAG**, **LLMs**, **Generative AI**, and **ML-based OCR**
@@ -88,7 +88,7 @@ Junior AI / Software Engineer with **3+ years** of hands-on experience deliverin
 
 ### 💼 Currently
 
-- **Junior AI / Software Engineer @ [Sasol](https://www.sasol.com)** — building enterprise AI platforms, GenAI knowledge assistants, and full-stack systems on Azure + AKS.
+- **AI / Software Engineer @ [Sasol](https://www.sasol.com)** — building enterprise AI platforms, GenAI knowledge assistants, and full-stack systems on Azure + AKS.
 - Contributing to AI architecture patterns shared across **🇿🇦 South Africa** and **🇩🇪 Germany** teams.
 
 ---

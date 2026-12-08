@@ -9,7 +9,7 @@ export type Role = {
 export const experience: Role[] = [
     {
         company: 'Sasol',
-        title: 'Junior AI / Software Engineer',
+        title: 'AI / Software Engineer',
         location: 'Johannesburg, South Africa',
         period: 'Aug 2024 – Present',
         bullets: [

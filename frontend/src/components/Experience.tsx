@@ -12,7 +12,7 @@ export default function Experience() {
                 <ol className="mt-12 relative border-l border-slate-200 dark:border-white/10 ml-3 space-y-10">
                     {experience.map((role) => (
                         <li key={role.title + role.period} className="pl-8">
-                            <span className="absolute -left-[7px] mt-2 h-3.5 w-3.5 rounded-full bg-brand-500 ring-4 ring-brand-500/20" />
+                            <span className="absolute -left-[7px] mt-2 h-3.5 w-3.5 rounded-full bg-brand-600 ring-4 ring-brand-100 dark:ring-brand-950" />
                             <div className="card">
                                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                                     <h3 className="text-lg font-semibold text-slate-900 dark:text-white">

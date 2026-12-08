@@ -1,8 +1,8 @@
 export const site = {
     name: 'Rito Chabalala',
     shortName: 'Rito',
-    role: 'AI / Software Engineer',
-    tagline: 'Full-Stack & Cloud Solutions · Data & AI Enablement',
+    role: 'AI / Software Engineer & Data Scientist',
+    tagline: 'Data Science, Software Engineering & Enterprise AI',
     location: 'Johannesburg, South Africa',
     email: 'ritochabalala@gmail.com',
     phone: '+27 63 247 3287',
@@ -18,5 +18,7 @@ export const site = {
         instagram: 'https://www.instagram.com/ritochabalala/',
     },
     summary:
-        'Junior AI / Software Engineer with 3+ years of hands-on experience delivering full-stack, cloud-based, and AI-driven solutions in enterprise environments. I design, build, and deploy scalable applications using DevSecOps practices, Azure, and modern AI/GenAI technologies.',
+        'AI / Software Engineer & Data Scientist with 4+ years of experience delivering data-driven, machine learning and enterprise AI solutions. Strong foundation in statistics, mathematics and computer science, with hands-on experience in Python, SQL, predictive modelling, statistical analysis, data engineering and model validation. Experienced in developing and deploying ML and AI solutions within Microsoft Azure and production enterprise environments.',
+    metaDescription:
+        'AI / Software Engineer & Data Scientist with 4+ years delivering data-driven, machine learning and enterprise AI solutions on Microsoft Azure.',
 };

@@ -16,10 +16,10 @@ export default function Skills() {
             <div className="container-page">
                 <div className="max-w-2xl">
                     <span className="section-eyebrow">Skills</span>
-                    <h2 className="section-title">Tools I use to ship</h2>
+                    <h2 className="section-title">A production-focused toolkit</h2>
                     <p className="mt-4 text-slate-600 dark:text-slate-400">
-                        A working stack across AI, full-stack development, cloud, and
-                        DevSecOps — chosen for what gets reliable software into production.
+                        Capabilities across application development, data, cloud, and
+                        delivery — selected for maintainability, security, and real-world use.
                     </p>
                 </div>
 
