@@ -20,11 +20,6 @@ export default function Footer() {
     const year = new Date().getFullYear();
     return (
         <footer className="relative mt-20 border-t border-slate-200 dark:border-white/10">
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 -top-px h-px bg-gradient-to-r from-transparent via-brand-500/60 to-transparent"
-            />
-
             <div className="container-page pt-12 pb-8">
                 <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.2fr]">
                     {/* Brand + tagline */}
@@ -41,7 +36,7 @@ export default function Footer() {
                             <span>{site.name}</span>
                         </a>
                         <p className="mt-3 text-sm text-slate-600 dark:text-slate-400 max-w-xs">
-                            {site.role} · building AI-driven, full-stack and cloud solutions.
+                            {site.tagline}
                         </p>
                         <p className="mt-4 inline-flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
                             <MapPin className="h-3.5 w-3.5" /> {site.location}

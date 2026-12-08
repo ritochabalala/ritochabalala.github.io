@@ -50,22 +50,19 @@ export default function Navbar() {
     return (
         <header
             className={`fixed inset-x-0 top-0 z-50 transition ${scrolled
-                ? 'bg-white/70 dark:bg-slate-950/70 backdrop-blur-md border-b border-slate-200 dark:border-white/10'
+                ? 'bg-white/95 dark:bg-[#0f1115]/95 backdrop-blur-sm border-b border-slate-200 dark:border-white/10'
                 : 'bg-transparent'
                 }`}
         >
             <div className="container-page flex h-16 items-center justify-between">
                 <a href="#top" className="flex items-center gap-2 text-slate-900 dark:text-white font-semibold tracking-tight">
-                    {/* <span className="inline-block h-8 w-8 rounded-lg bg-gradient-to-br from-brand-400 to-violet-500 grid place-items-center text-sm text-white">
-                        R
-                    </span> */}
                     <img
                         src="/icon-32.png"
                         alt=""
                         aria-hidden="true"
                         width={32}
                         height={32}
-                        className="h-8 w-8 rounded-lg object-cover ring-1 ring-slate-200 dark:ring-white/10"
+                        className="h-8 w-8 rounded-md object-cover ring-1 ring-slate-200 dark:ring-white/10"
                     />
                     <span className="hidden sm:inline">{site.name}</span>
                 </a>
@@ -92,7 +89,7 @@ export default function Navbar() {
                 <div className="hidden md:flex items-center gap-2">
                     <ThemeToggle />
                     <a href="#contact" className="btn-primary">
-                        Get in touch
+                        Let&apos;s talk
                     </a>
                 </div>
 
@@ -133,7 +130,7 @@ export default function Navbar() {
                             );
                         })}
                         <a href="#contact" onClick={() => setOpen(false)} className="btn-primary self-start">
-                            Get in touch
+                            Let&apos;s talk
                         </a>
                     </nav>
                 </div>

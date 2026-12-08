@@ -18,11 +18,16 @@ export const metadata: Metadata = {
         default: `${site.name} — ${site.role}`,
         template: `%s · ${site.name}`,
     },
-    description: site.summary,
+    description: site.metaDescription,
     keywords: [
         'Rito Chabalala',
         'AI Engineer',
         'Software Engineer',
+        'Data Scientist',
+        'Python',
+        'SQL',
+        'Predictive Modelling',
+        'Data Engineering',
         'Full Stack Developer',
         'Azure',
         'GenAI',
@@ -40,7 +45,7 @@ export const metadata: Metadata = {
         url: site.url,
         siteName: site.name,
         title: `${site.name} — ${site.role}`,
-        description: site.summary,
+        description: site.metaDescription,
         images: [
             {
                 url: '/og-image.png',
@@ -53,7 +58,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: `${site.name} — ${site.role}`,
-        description: site.summary,
+        description: site.metaDescription,
         images: ['/og-image.png'],
     },
     robots: { index: true, follow: true },

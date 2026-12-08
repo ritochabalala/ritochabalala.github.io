@@ -1,6 +1,6 @@
 # ritochabalala.github.io — Portfolio
 
-Personal portfolio of **Rito Chabalala** — Junior AI / Software Engineer.
+Personal portfolio of **Rito Chabalala** — AI / Software Engineer.
 
 Built with **Next.js 16** (App Router), **Tailwind CSS**, **TypeScript**, statically exported and deployed to **GitHub Pages** (also runs on Vercel out of the box).
 

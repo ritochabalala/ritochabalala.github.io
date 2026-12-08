@@ -5,18 +5,14 @@ export default function Contact() {
     return (
         <section id="contact" className="section">
             <div className="container-page">
-                <div className="card relative overflow-hidden">
-                    <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-brand-500/20 blur-3xl" />
-                    <div className="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-violet-500/20 blur-3xl" />
-
-                    <div className="relative grid lg:grid-cols-2 gap-10 items-center">
+                <div className="card">
+                    <div className="grid lg:grid-cols-2 gap-10 items-center">
                         <div>
                             <span className="section-eyebrow">Contact</span>
-                            <h2 className="section-title">Let's build something.</h2>
+                            <h2 className="section-title">Let&apos;s discuss the problem you need to solve.</h2>
                             <p className="mt-4 text-slate-600 dark:text-slate-300 max-w-md">
-                                Open to collaborations on AI, full-stack, and cloud projects —
-                                or just a good chat about engineering. The fastest way to reach
-                                me is email or LinkedIn.
+                                I&apos;m open to focused collaborations in software engineering,
+                                cloud, and applied AI. Email or LinkedIn is the best place to start.
                             </p>
                             <p className="mt-4 inline-flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
                                 <MapPin className="h-4 w-4" /> {site.location}
